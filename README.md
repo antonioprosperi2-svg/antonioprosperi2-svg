@@ -2,6 +2,8 @@
 
 <img width="600" height="160" alt="beeladybug-wordpress-badge" src="https://github.com/user-attachments/assets/29fc5ea4-7640-44e4-ad5b-42be4baf0d7c" />
 
+[![SourceForge downloads](https://img.shields.io/sourceforge/dt/beeladybug-wordpress.svg?label=SourceForge&logo=sourceforge)](https://sourceforge.net/projects/beeladybug-wordpress/files/latest/download)
+
 Warehouse worker by day, game dev by night 🌙
 I build small open-source tools in vanilla JavaScript, zero dependencies, hohihihi 💚
 
@@ -15,7 +17,7 @@ A debug HUD that finds layout and CSS problems on your page.
 - [Chrome extension](https://chromewebstore.google.com/detail/beeladybug/hoeblomajmbdbgkklcggiiolhigfkpak)
 - [WordPress plugin](https://github.com/antonioprosperi2-svg/beeladybug-wordpress)
 
-[![SourceForge downloads](https://img.shields.io/sourceforge/dt/beeladybug-wordpress.svg?label=SourceForge&logo=sourceforge)](https://sourceforge.net/projects/beeladybug-wordpress/files/latest/download)
+
 
 Want to help? Look for the issues labeled `good first issue` 🙂
 
