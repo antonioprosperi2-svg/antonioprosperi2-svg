@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fbbe8"/>
+      <stop offset="1" stop-color="#d6ecfb"/>
+    </linearGradient>
+    <pattern id="snowBig" width="150" height="150" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="30" r="4" fill="#fff"/>
+      <circle cx="95" cy="15" r="3" fill="#fff"/>
+      <circle cx="60" cy="90" r="4.5" fill="#fff"/>
+      <circle cx="130" cy="110" r="3.5" fill="#fff"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="30 150" dur="6s" repeatCount="indefinite"/>
+    </pattern>
+    <pattern id="snowSmall" width="90" height="90" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="20" r="2" fill="#fff" opacity=".8"/>
+      <circle cx="55" cy="10" r="1.5" fill="#fff" opacity=".8"/>
+      <circle cx="35" cy="60" r="2" fill="#fff" opacity=".8"/>
+      <circle cx="80" cy="75" r="1.5" fill="#fff" opacity=".8"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="-15 90" dur="9s" repeatCount="indefinite"/>
+    </pattern>
+    <filter id="glow" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#ffffff" flood-opacity="1"/></filter>
+  </defs>
+  <rect width="900" height="220" rx="18" fill="url(#sky)"/>
+  <rect width="900" height="220" rx="18" fill="url(#snowSmall)"/>
+  <path d="M0 185 Q150 150 300 180 T600 175 T900 170 V220 H0 Z" fill="#ffffff"/>
+  <path d="M0 200 Q200 180 450 198 T900 192 V220 H0 Z" fill="#eef6fd"/>
+  <text x="450" y="105" text-anchor="middle" font-family="Segoe UI, Verdana, sans-serif" font-size="52" font-weight="800" fill="#c0392b" filter="url(#glow)">Merry Christmas!</text>
+  <text x="450" y="145" text-anchor="middle" font-family="Segoe UI, Verdana, sans-serif" font-size="20" font-weight="600" fill="#1e7d32">from the Bee hive: BeeEngine · BeeLadybug · BeeSchool</text>
+  <rect width="900" height="220" rx="18" fill="url(#snowBig)"/>
+</svg>
